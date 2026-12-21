@@ -1,22 +1,50 @@
 ---
-layout: page
-title: "About Vishwas Chourasiya"
-subtitle: "Associate Software Developer • Full-Stack & Telephony Engineer"
+layout: default
+title: About
+description: Vishwas Chourasiya is an Associate Software Developer at Reak Infotech in Jabalpur, India.
 permalink: /about/
 ---
-
-<div class="about-page-container">
-  <div class="about-hero-banner">
-    <img src="{{ '/assets/images/about-illustration.svg' | relative_url }}" alt="Vishwas Chourasiya - Software Developer Workspace" class="about-hero-image" width="800" height="380" />
+<section class="page about-page" aria-labelledby="about-title">
+  <div class="about-intro">
+    <div>
+      <h1 id="about-title">About me</h1>
+      <p class="lede">I’m based in Jabalpur, India. My work spans Django APIs, Vue interfaces in TypeScript, and voice features built with Asterisk.</p>
+    </div>
+    <img class="about-photo" src="{{ '/assets/images/vishwas-chourasiya.jpeg' | relative_url }}" width="200" height="200" alt="Vishwas Chourasiya in a white collared shirt">
   </div>
 
-  <div class="about-content-card">
-    <p class="about-lead">
-      Hello! I'm <strong>Vishwas Chourasiya</strong>, an <strong>Associate Software Developer</strong> and <strong>Full-Stack &amp; Telephony Engineer</strong> based in India. I specialize in building high-performance web backends, resilient real-time voice and telephony infrastructures with <strong>Asterisk PBX / IVR</strong>, and scalable cloud architectures using <strong>Python, Django, Node.js</strong>, and modern frontend tools.
-    </p>
+  <div class="about-details">
+    <section aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <dl class="detail-list">
+        <div>
+          <dt>Associate Software Developer</dt>
+          <dd>Reak Infotech LLP · Aug 2025–present</dd>
+        </div>
+        <div>
+          <dt>MERN Stack Development Intern</dt>
+          <dd>EY Global Delivery Services / AICTE · Dec 2024–Jan 2025</dd>
+        </div>
+        <div>
+          <dt>AI &amp; Cloud Integration Intern</dt>
+          <dd>Edunet Foundation / AICTE &amp; IBM SkillsBuild · Jun–Jul 2024</dd>
+        </div>
+      </dl>
+    </section>
 
-    <p class="about-lead">
-      With an active open-source footprint of over <strong>35+ repositories</strong>, I enjoy solving complex systems challenges—ranging from low-level C network protocol implementations and algorithmic constraint solvers to production-ready RESTful APIs and real-time WebSocket telemetry. My engineering philosophy centers on clean code architecture, latency reduction, and crafting intuitive, dependable software solutions.
-    </p>
+    <section aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <dl class="detail-list">
+        <div>
+          <dt>Master of Computer Applications</dt>
+          <dd>Shri Ram Institute of Technology · 2024–2026</dd>
+        </div>
+        <div>
+          <dt>Bachelor of Computer Applications</dt>
+          <dd>Dr. Harisingh Gour University · 2021–2024</dd>
+        </div>
+      </dl>
+      <a class="text-link" href="{{ site.resume | relative_url }}">Full résumé <span class="file-type">(PDF)</span></a>
+    </section>
   </div>
-</div>
+</section>

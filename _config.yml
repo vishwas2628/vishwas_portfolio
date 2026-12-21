@@ -1,66 +1,36 @@
-title: "Vishwas Chourasiya"
-tagline: "Associate Software Developer | Full-Stack & Telephony Engineer"
-
-email: "vishwaschourasiya@gmail.com"
-description: "Personal portfolio and technical case studies of Vishwas Chourasiya. Software engineer specializing in Python, Django, Node.js, Asterisk IVR, C, and real-time distributed systems."
-url: "https://vishwas2628.github.io"
-baseurl: "/vishwas_portfolio"
-image: "/assets/images/social-card.png"
+title: Vishwas Chourasiya
+tagline: Software Developer
+description: Software developer working on backend APIs, web applications, and Asterisk phone systems.
+url: https://vishwas2628.github.io
+baseurl: /vishwas_portfolio
+image: /assets/images/vishwas-chourasiya.jpeg
 
 author:
-  name: "Vishwas Chourasiya"
-  initials: "VC"
-  role: "Associate Software Developer"
-  short_title: "Software Engineer"
-  title: "Associate Software Developer | Full-Stack & Telephony Engineer"
-  avatar: "/assets/images/avatar.svg"
-  email: "vishwaschourasiya@gmail.com"
-  github: "vishwas2628"
-  linkedin: "vishwaschourasiya37"
-  reddit: "Odd_Neck5739"
-  location: "India"
-  bio: "Passionate software developer dedicated to crafting scalable web applications, real-time telephony/IVR solutions, and integrating AI into robust backend architectures."
+  name: Vishwas Chourasiya
+  email: vishwaschourasiya@gmail.com
+  github: https://github.com/vishwas2628
+  linkedin: https://linkedin.com/in/vishwaschourasiya37
 
-# Markdown & Syntax Highlighting
+resume: /assets/docs/Resume-30-07-26.pdf
+
 markdown: kramdown
-kramdown:
-  input: GFM
-  syntax_highlighter: rouge
-  syntax_highlighter_opts:
-    css_class: 'highlight'
-    span:
-      line_numbers: false
-    block:
-      line_numbers: true
 
-permalink: /blog/:year/:month/:day/:title/
-
-# Custom Collections
 collections:
   projects:
     output: true
     permalink: /projects/:name/
 
-# Front Matter Defaults
 defaults:
   - scope:
       path: ""
-      type: "posts"
+      type: projects
     values:
-      layout: "post"
-  - scope:
-      path: ""
-      type: "projects"
-    values:
-      layout: "project"
+      layout: project
 
-# Plugins
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
 
-# Exclude from processing
 exclude:
   - vendor
   - .bundle
@@ -68,4 +38,6 @@ exclude:
   - node_modules
   - .env
   - .idea
-  - README.md
+  - Vishwas_profile.jpeg
+  - my-passport-photo-Copy (1).jpg
+  - user-original.png
