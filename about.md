@@ -8,7 +8,9 @@ permalink: /about/
   <div class="about-intro">
     <div>
       <h1 id="about-title">About me</h1>
-      <p class="lede">I’m based in Jabalpur, India. My work spans Django APIs, Vue interfaces in TypeScript, and voice features built with Asterisk.</p>
+      <p class="lede">I work as a software developer at Reak Infotech in Jabalpur. I mainly use Python to manage telephony events in Asterisk. I also do some work with TypeScript and Django APIs.</p>
+      <p class="lede">Outside work, I enjoy travelling and would love to explore more of the world.</p>
+      <p class="lede">I mostly play chess in my free time. My longest streak is 180 days. I also like watching anime.</p>
     </div>
     <img class="about-photo" src="{{ '/assets/images/vishwas-chourasiya.jpeg' | relative_url }}" width="200" height="200" alt="Vishwas Chourasiya in a white collared shirt">
   </div>
